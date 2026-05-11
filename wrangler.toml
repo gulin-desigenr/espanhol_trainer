@@ -1,0 +1,6 @@
+name = "espanhol-trainer"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "dist"
+
+[vars]
+# Configure OPENAI_API_KEY via Cloudflare Pages dashboard — nunca commitar a chave
